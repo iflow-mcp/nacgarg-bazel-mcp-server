@@ -1,5 +1,5 @@
 {
-  "name": "@nacgarg/bazel-mcp-server",
+  "name": "@iflow-mcp/nacgarg_bazel-mcp-server",
   "version": "0.1.0",
   "description": "MCP server for interacting with Bazel",
   "license": "MIT",
